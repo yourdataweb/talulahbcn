@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Av. de Francesc Macià, 167 · Vilanova i la Geltrú",
     "title": "Talulah Bcn, sabateria a Vilanova",
-    "subtitle": "Talulah Bcn és sabateria a Av. de Francesc Macià, 167, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "Talulah Bcn és sabateria a Av. de Francesc Macià, 167, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar a la botiga",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Sabateria a Vilanova i la Geltrú",
@@ -31,7 +31,7 @@
   "about": {
     "eyebrow": "La botiga",
     "title": "Sabateria de barri, amb tracte directe",
-    "lead": "Talulah Bcn és sabateria a Av. de Francesc Macià, 167, a Vilanova i la Geltrú.",
+    "lead": "Talulah Bcn és sabateria a Av. de Francesc Macià, 167, , a Vilanova i la Geltrú.",
     "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
     "body2": "Els clients en destaquen el tracte i la claredat. Talulah Bcn treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
     "fact1Label": "On som",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Sabateria a Av. de Francesc Macià, 167, Vilanova i la Geltrú.",
+    "tagline": "Sabateria a Av. de Francesc Macià, 167, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "Talulah Bcn · Talulah Bcn, sabateria a Vilanova · Vilanova i la Geltrú",
-    "description": "Sabateria a Av. de Francesc Macià, 167, Vilanova i la Geltrú. Talulah Bcn, amb atenció directa i telèfon de contacte.",
+    "description": "Sabateria a Av. de Francesc Macià, 167, , Vilanova i la Geltrú. Talulah Bcn, amb atenció directa i telèfon de contacte.",
     "ogAlt": "Talulah Bcn, sabateria a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
